@@ -1,0 +1,13 @@
+# CodeVault - Lightweight Terminal Code Snippet Manager
+# Zero external dependencies - uses only Python standard library
+# Python 3.8+ required
+
+# No dependencies required for core functionality
+# The following are optional for development:
+
+# Development dependencies (optional)
+# pytest>=7.0
+# pytest-cov>=4.0
+# black>=23.0
+# isort>=5.0
+# mypy>=1.0
